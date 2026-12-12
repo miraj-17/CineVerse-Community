@@ -1,0 +1,33 @@
+name: Validate Community UI Packs
+
+on:
+  pull_request:
+    paths:
+      - "ui-packs.json"
+      - "packs/**"
+      - "scripts/validate_ui_packs.py"
+      - ".github/workflows/validate-ui-packs.yml"
+  push:
+    branches: [main]
+    paths:
+      - "ui-packs.json"
+      - "packs/**"
+      - "scripts/validate_ui_packs.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate catalog and UI Pack layouts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out submitted changes
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate community catalog and packs
+        run: python scripts/validate_ui_packs.py
