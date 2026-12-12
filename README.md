@@ -18,9 +18,9 @@ A public, community-maintained gallery of custom CineVerse interfaces.
      "manifestUrl": "https://raw.githubusercontent.com/miraj-17/CineVerse-Community/main/packs/my-cinematic-theme/ui.json"
    }
    ```
-5. Open a Pull Request. Include screenshots, a short description, and confirmation that you own or may redistribute all included assets.
+5. Open a Pull Request. Include screenshots, a short description, and confirmation that you own or may redistribute all included assets. The automatic **Validate Community UI Packs** check must pass before review.
 
-The maintainers review the layout, links, attribution, and rendering before merging. **Only merged entries are published in the in-app Community Gallery.** Do not add private links, personal data, executable code, APKs, or copyrighted assets without permission.
+GitHub Actions automatically checks catalog JSON, canonical manifest paths, required metadata, duplicate IDs/URLs, native component and route allowlists, layout depth/count/text limits, and safe local image/font asset paths. It does not execute submitted code or automatically publish submissions. Maintainers still review the layout, links, attribution, licensing, and rendering before merging. **Only merged entries are published in the in-app Community Gallery.** Do not add private links, personal data, executable code, APKs, or copyrighted assets without permission.
 
 ## UI Pack format
 
@@ -63,7 +63,7 @@ The app's public catalog URL is:
 
 `https://raw.githubusercontent.com/miraj-17/CineVerse-Community/main/ui-packs.json`
 
-Add one `manifestUrl` entry per approved pack. The URL must point to a publicly accessible HTTPS JSON manifest/layout. The catalog is limited to 100 entries by the app.
+Add one `manifestUrl` entry per approved pack. For community submissions, use `https://raw.githubusercontent.com/miraj-17/CineVerse-Community/main/packs/<pack-name>/ui.json`. The validator checks that each referenced file exists in the repository. The catalog is limited to 100 entries by the app.
 
 ## Licensing and moderation
 
