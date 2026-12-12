@@ -3,6 +3,9 @@
   "packs": [
     {
       "manifestUrl": "https://raw.githubusercontent.com/miraj-17/CineVerse-Community/main/packs/community-gallery-smoke-test/ui.json"
+    },
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/miraj-17/CineVerse-Community/main/packs/cinemax-full-interface/ui.json"
     }
   ]
 }
