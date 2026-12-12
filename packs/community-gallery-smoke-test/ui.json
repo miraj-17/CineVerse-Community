@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "id": "community-gallery-smoke-test",
+  "name": "Community Gallery Test",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": "CineVerse Community Test",
+  "description": "A small validation and gallery-fetch smoke-test pack.",
+  "theme": {
+    "background": "#080A10",
+    "surface": "#171B26",
+    "text": "#FFFFFF",
+    "accent": "#8B7CFF",
+    "navigationBackground": "#10131B"
+  },
+  "navigation": [
+    {
+      "route": "home",
+      "label": "Home",
+      "icon": "home"
+    },
+    {
+      "route": "library",
+      "label": "Library",
+      "icon": "library"
+    },
+    {
+      "route": "settings",
+      "label": "Settings",
+      "icon": "settings"
+    }
+  ],
+  "home": [
+    {
+      "type": "heading",
+      "text": "Community Gallery Test",
+      "size": 26,
+      "weight": "bold"
+    },
+    {
+      "type": "text",
+      "text": "If this pack appears in CineVerse Community Gallery, catalog loading is working."
+    },
+    {
+      "type": "slot",
+      "name": "continueWatching"
+    },
+    {
+      "type": "slot",
+      "name": "discovery"
+    }
+  ]
+}
