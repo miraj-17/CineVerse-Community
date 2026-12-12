@@ -178,9 +178,19 @@ def main():
         if not isinstance(layout, dict):
             fail(relative, "root must be an object")
             continue
-        for field in ("id", "name", "version", "author"):
+        for field in ("id", "name", "version", "author", "previewImageUrl", "sourceUrl", "license"):
             if not str(layout.get(field, "")).strip():
                 fail(relative, f"required field '{field}' is missing")
+        preview_url = str(layout.get("previewImageUrl", "")).strip()
+        preview_parsed = urlparse(preview_url)
+        if preview_parsed.scheme != "https" or not preview_parsed.hostname or preview_parsed.username:
+            fail(relative, "previewImageUrl must be a public HTTPS image URL")
+        source_url = str(layout.get("sourceUrl", "")).strip()
+        source_parsed = urlparse(source_url)
+        if source_parsed.scheme != "https" or not source_parsed.hostname or source_parsed.username:
+            fail(relative, "sourceUrl must be a public HTTPS source page")
+        if len(str(layout.get("license", ""))) > 200:
+            fail(relative, "license field exceeds 200 characters")
         pack_id = str(layout.get("id", "")).strip()
         if pack_id:
             if not re.fullmatch(r"[A-Za-z0-9._-]{1,64}", pack_id):
