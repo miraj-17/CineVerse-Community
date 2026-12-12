@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "id": "freeplix-catalogue-adaptation",
+  "name": "Freeplix Catalogue",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": "Freeplix contributors · native adaptation by CineVerse Community",
+  "description": "A CineVerse-native adaptation of Freeplix's catalogue presentation. Uses the original project screenshot as its gallery cover; CineVerse's live catalogue slots keep real app data and playback connections.",
+  "previewImageUrl": "https://raw.githubusercontent.com/iamnabink/Freeplix/main/ss/phone1.png",
+  "sourceUrl": "https://github.com/iamnabink/Freeplix",
+  "license": "MIT License (Freeplix); see original repository LICENSE",
+  "theme": {
+    "background": "#101014",
+    "surface": "#1B1B22",
+    "text": "#F5F5F7",
+    "accent": "#E3B56B",
+    "navigationBackground": "#15151B",
+    "fontFamily": "sans-serif"
+  },
+  "navigation": [
+    {
+      "route": "Home",
+      "label": "Home",
+      "icon": "home",
+      "showLabel": true
+    },
+    {
+      "route": "Search",
+      "label": "Search",
+      "icon": "search",
+      "showLabel": true
+    },
+    {
+      "route": "Library",
+      "label": "My List",
+      "icon": "bookmark",
+      "showLabel": true
+    },
+    {
+      "route": "Settings",
+      "label": "Settings",
+      "icon": "settings",
+      "showLabel": true
+    }
+  ],
+  "home": [
+    {
+      "type": "row",
+      "gap": 8,
+      "children": [
+        {
+          "type": "heading",
+          "text": "FREEPLIX",
+          "size": 25,
+          "weight": "black",
+          "color": "#F5F5F7"
+        },
+        {
+          "type": "spacer",
+          "width": 8
+        },
+        {
+          "type": "badge",
+          "text": "COMMUNITY EDITION",
+          "background": "#34302A",
+          "color": "#E3B56B"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "A catalogue-first cinema experience",
+      "size": 13,
+      "color": "#B7B5B0"
+    },
+    {
+      "type": "slot",
+      "name": "continueWatching"
+    },
+    {
+      "type": "divider",
+      "color": "#34343B"
+    },
+    {
+      "type": "heading",
+      "text": "Discover",
+      "size": 22,
+      "weight": "bold"
+    },
+    {
+      "type": "slot",
+      "name": "discovery"
+    },
+    {
+      "type": "card",
+      "background": "#1B1B22",
+      "radius": 16,
+      "padding": 14,
+      "children": [
+        {
+          "type": "heading",
+          "text": "Browse your cinema",
+          "size": 18,
+          "weight": "bold"
+        },
+        {
+          "type": "text",
+          "text": "Explore films and series, search the catalogue, and keep track of what you watch.",
+          "size": 13,
+          "color": "#B7B5B0"
+        },
+        {
+          "type": "button",
+          "text": "Open My List",
+          "action": "library"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,8 @@
 {
   "schemaVersion": 1,
-  "packs": []
+  "packs": [
+    {
+      "manifestUrl": "https://raw.githubusercontent.com/miraj-17/CineVerse-Community/main/packs/freeplix-catalogue/ui.json"
+    }
+  ]
 }
