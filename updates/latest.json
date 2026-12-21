@@ -1,7 +1,7 @@
 {
-  "versionCode": 1579,
-  "versionName": "0.1.579",
-  "apkUrl": "https://github.com/miraj-17/CineVerse-Community/releases/download/cineverse-1579/cineverse-1579-arm64-v8a.apk",
-  "sha256": "6cc34ba68cf51c4af52e83379048ec74ea72b9d688cc3feac1a22892f8a12d4e",
+  "versionCode": 1581,
+  "versionName": "0.1.581",
+  "apkUrl": "https://github.com/miraj-17/CineVerse-Community/releases/download/cineverse-1581/cineverse-1581-arm64-v8a.apk",
+  "sha256": "ae774596e15bc95404bc537be3428b4bb0f665b09e6f9527b67a61639a681512",
   "releaseNotes": "Automated CineVerse update"
 }
